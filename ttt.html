@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edirisinghe Super Motors | Premium Motorcycle Repair & Customization</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#E11D48',
+                            dark: '#0F172A',
+                            darker: '#020617',
+                            gray: '#1E293B',
+                            accent: '#F43F5E'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Orbitron', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(180deg, rgba(2,6,23,0.7) 0%, rgba(2,6,23,0.95) 100%), 
+                        url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-brand-darker text-gray-100 font-sans tracking-wide">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brand-red p-2.5 rounded-lg text-white shadow-lg shadow-brand-red/20">
+                    <i class="fa-solid fa-motorcycle text-xl"></i>
+                </div>
+                <div>
+                    <span class="font-heading font-black text-xl tracking-wider text-white block">EDIRISINGHE</span>
+                    <span class="font-heading text-xs tracking-widest text-brand-red font-bold uppercase block -mt-1">Super Motors</span>
+                </div>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8 font-medium text-sm tracking-wider uppercase">
+                <a href="#home" class="text-white hover:text-brand-red transition-colors">Home</a>
+                <a href="#services" class="text-gray-400 hover:text-white transition-colors">Services</a>
+                <a href="#why-us" class="text-gray-400 hover:text-white transition-colors">Why Choose Us</a>
+                <a href="#book" class="text-gray-400 hover:text-white transition-colors">Book Service</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="#book" class="bg-brand-red hover:bg-brand-accent text-white px-6 py-2.5 rounded-lg font-heading text-xs uppercase tracking-wider font-bold transition-all transform hover:-translate-y-0.5 shadow-lg shadow-brand-red/20">
+                    Book Appointment
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-[calc(100vh-80px)] flex items-center justify-center relative px-4">
+        <div class="max-w-4xl mx-auto text-center z-10 py-12">
+            <span class="inline-block bg-brand-red/10 border border-brand-red/30 text-brand-red font-heading text-xs tracking-widest uppercase px-4 py-1.5 rounded-full mb-6 font-bold">
+                Premium Motorcycle Engineering
+            </span>
+            <h1 class="font-heading font-black text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight uppercase leading-tight mb-6">
+                Rev Up Your <br class="hidden sm:inline"><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-rose-400">Bike's Performance</span>
+            </h1>
+            <p class="text-gray-400 text-base sm:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Expert repairs, precision performance tuning, and high-end styling modifications. Built for riders who demand ultimate perfection on the road.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#book" class="w-full sm:w-auto bg-brand-red hover:bg-brand-accent text-white px-8 py-4 rounded-xl font-heading tracking-wider font-bold text-sm uppercase transition-all shadow-lg shadow-brand-red/30 text-center">
+                    Book Your Service
+                </a>
+                <a href="#services" class="w-full sm:w-auto bg-brand-gray/60 hover:bg-brand-gray text-white border border-gray-700 px-8 py-4 rounded-xl font-heading tracking-wider font-bold text-sm uppercase transition-all text-center">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics / Highlights Bar -->
+    <section class="bg-brand-dark border-y border-gray-800 py-8 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+                <p class="font-heading text-3xl font-black text-white">100%</p>
+                <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Precision Guarantee</p>
+            </div>
+            <div>
+                <p class="font-heading text-3xl font-black text-brand-red">Expert</p>
+                <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Mechanics</p>
+            </div>
+            <div>
+                <p class="font-heading text-3xl font-black text-white">Premium</p>
+                <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Tools & Equipment</p>
+            </div>
+            <div>
+                <p class="font-heading text-3xl font-black text-brand-red">Custom</p>
+                <p class="text-xs uppercase tracking-wider text-gray-500 mt-1">Sticker & Mod Layouts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="font-heading font-black text-3xl sm:text-5xl uppercase text-white tracking-wide">
+                Our Pro <span class="text-brand-red">Services</span>
+            </h2>
+            <div class="h-1 w-20 bg-brand-red mx-auto mt-4 rounded"></div>
+            <p class="text-gray-400 mt-4 max-w-xl mx-auto text-sm sm:text-base">
+                From basic maintenance to full-blown performance overhauls, we keep your motorcycle running at peak efficiency.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Service 1 -->
+            <div class="bg-brand-dark p-8 rounded-2xl border border-gray-800/60 hover:border-brand-red/40 transition-all group">
+                <div class="text-brand-red text-3xl mb-5 group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3 class="font-heading font-bold text-lg uppercase text-white mb-3">Full Maintenance</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Comprehensive engine diagnostic checks, deep fluid flush, brake calibration, and major safety inspections.</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-brand-dark p-8 rounded-2xl border border-gray-800/60 hover:border-brand-red/40 transition-all group">
+                <div class="text-brand-red text-3xl mb-5 group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-solid fa-gauge-high"></i>
+                </div>
+                <h3 class="font-heading font-bold text-lg uppercase text-white mb-3">Performance Tuning</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">High-precision carburetor balancing, ECU remapping adjustments, fuel injector tuning, and power optimization.</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-brand-dark p-8 rounded-2xl border border-gray-800/60 hover:border-brand-red/40 transition-all group">
+                <div class="text-brand-red text-3xl mb-5 group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+                <h3 class="font-heading font-bold text-lg uppercase text-white mb-3">Custom Modifications</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Premium layout sticker design wrapping, body component aesthetic updates, and structural bike enhancements.</p>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-brand-dark p-8 rounded-2xl border border-gray-800/60 hover:border-brand-red/40 transition-all group">
+                <div class="text-brand-red text-3xl mb-5 group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-solid fa-oil-can"></i>
+                </div>
+                <h3 class="font-heading font-bold text-lg uppercase text-white mb-3">Quick Lube & Filters</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Rapid premium oil replacements, air & fuel filter cleaning, spark plug upgrades, and drive chain lubrication.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="bg-brand-dark py-24 px-4 border-y border-gray-800">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-brand-red font-heading text-xs tracking-widest uppercase font-bold block mb-2">The Workshop Standard</span>
+                <h2 class="font-heading font-black text-3xl sm:text-4xl uppercase text-white tracking-wide mb-6">
+                    Engineered For Riders Who <span class="text-brand-red">Demand Power</span>
+                </h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    At Edirisinghe Super Motors, we treat every bike like it's a track machine. Our local offline systems and premium mechanical diagnostic setups guarantee ultra-accurate turnaround metrics with transparent handling.
+                </p>
+
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-brand-red/10 border border-brand-red/30 p-2 rounded-lg text-brand-red mt-1">
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold font-heading text-sm uppercase tracking-wide">Elite Technical Diagnostic Systems</h4>
+                            <p class="text-gray-400 text-sm mt-1">Pinpoint errors and tune power bands with professional tooling.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-brand-red/10 border border-brand-red/30 p-2 rounded-lg text-brand-red mt-1">
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold font-heading text-sm uppercase tracking-wide">Professional Grade Parts Only</h4>
+                            <p class="text-gray-400 text-sm mt-1">We source only verified, highly durable components for maximum longevity.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-brand-red/10 border border-brand-red/30 p-2 rounded-lg text-brand-red mt-1">
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold font-heading text-sm uppercase tracking-wide">Instant Billing Transparency</h4>
+                            <p class="text-gray-400 text-sm mt-1">Clean structured invoice breakdown records sent directly to your phone tracking data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative bg-brand-darker p-2 rounded-2xl border border-gray-800 shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?q=80&w=1974&auto=format&fit=crop" alt="Motorcycle engine detail" class="rounded-xl w-full h-96 object-cover filter grayscale contrast-125 hover:grayscale-0 transition-all duration-500">
+                <div class="absolute bottom-6 left-6 bg-brand-darker/90 backdrop-blur border border-gray-700 p-6 rounded-xl max-w-xs">
+                    <p class="font-heading font-black text-2xl text-white">FAST</p>
+                    <p class="text-gray-400 text-xs mt-1 uppercase tracking-wider">Turnaround times so you can get right back onto the asphalt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section / Contact Form -->
+    <section id="book" class="py-24 px-4 max-w-3xl mx-auto">
+        <div class="bg-brand-dark border border-gray-800 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-red/5 rounded-full blur-2xl -mr-10 -mt-10"></div>
+            
+            <div class="text-center mb-10">
+                <h2 class="font-heading font-black text-2xl sm:text-4xl uppercase text-white tracking-wide">
+                    Book Your <span class="text-brand-red">Slot</span>
+                </h2>
+                <p class="text-gray-400 text-sm mt-2">Fill in your bike details to secure premium workshop garage time.</p>
+            </div>
+
+            <form class="space-y-6" onsubmit="event.preventDefault(); alert('Booking Request Received! We will get back to you shortly.');">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-2">Full Name</label>
+                        <input type="text" required class="w-full bg-brand-darker border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors text-sm" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-2">Phone Number</label>
+                        <input type="tel" required class="w-full bg-brand-darker border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors text-sm" placeholder="Contact number">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-2">Motorcycle Model</label>
+                        <input type="text" required class="w-full bg-brand-darker border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors text-sm" placeholder="e.g. Yamaha FZ, Honda CBR">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-2">Select Service Track</label>
+                        <select class="w-full bg-brand-darker border border-gray-700 rounded-xl px-4 py-3 text-gray-400 focus:outline-none focus:border-brand-red transition-colors text-sm">
+                            <option>Full Maintenance Package</option>
+                            <option>Performance Diagnostic & Tune</option>
+                            <option>Custom Modification & Stickers</option>
+                            <option>Routine Oil & Filter Service</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-2">Additional Tuning/Repair Notes</label>
+                    <textarea rows="4" class="w-full bg-brand-darker border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors text-sm placeholder-gray-600" placeholder="Describe any specific issues, performance limits, or graphic styling layout ideas..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-brand-red hover:bg-brand-accent text-white py-4 rounded-xl font-heading tracking-wider font-bold text-sm uppercase transition-all shadow-lg shadow-brand-red/20 transform hover:-translate-y-0.5">
+                    Submit Repair Booking Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-darker border-t border-gray-800 py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brand-red/10 text-brand-red p-2 rounded border border-brand-red/20">
+                    <i class="fa-solid fa-motorcycle"></i>
+                </div>
+                <div>
+                    <span class="font-heading font-black text-sm tracking-wider text-white block">EDIRISINGHE SUPER MOTORS</span>
+                    <span class="text-[10px] uppercase text-gray-500 tracking-widest block font-bold">Precision Performance Garage</span>
+                </div>
+            </div>
+
+            <p class="text-xs text-gray-500 font-medium">
+                &copy; 2026 Edirisinghe Super Motors. All rights reserved. Built for supreme engineering.
+            </p>
+
+            <div class="flex space-x-4 text-gray-400 text-sm">
+                <a href="#" class="hover:text-brand-red transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="hover:text-brand-red transition-colors"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-brand-red transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-brand-red transition-colors"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
